@@ -1,0 +1,23 @@
+# --- Core FastAPI and ASGI Server ---
+fastapi==0.104.1
+uvicorn[standard]==0.24.0.post1
+pydantic==2.5.3  # Pydantic V2 is standard for recent FastAPI
+
+# --- Machine Learning and Data Handling ---
+# NOTE: Torch version should match your system (CPU/GPU).
+# This version is a common, modern version for Python 3.10 on CPU/General use.
+torch==2.1.2  
+numpy==1.26.2
+scikit-learn==1.3.2  # For LinearRegression and general utilities
+requests==2.31.0     # For downloading images
+Pillow==10.1.0       # For image handling
+
+# --- Multi-Modal and NLP Libraries ---
+# Transformers version compatible with PyTorch 2.1.x
+transformers==4.35.2
+nltk==3.8.1          # For VADER
+textstat==0.7.3      # For readability metrics (Flesch-Kincaid)
+openai==1.30.1       # Required for GPT explanation generation
+
+# --- Utilities for FastAPI File/Form Data ---
+python-multipart==0.0.6
